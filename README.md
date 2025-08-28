@@ -62,6 +62,26 @@ Once the server is running, you can access:
 - `POST /users/` - Create new user
 - `GET /users/{username}/items/{item_id}` - Get user and item combination
 
+## books2: UI + CRUD Demo
+
+An additional demo app with a modern UI for managing books.
+
+Run:
+```bash
+uvicorn books2:app --reload
+```
+Open:
+- UI: http://localhost:8000
+- API: 
+  - GET `/books`
+  - GET `/books/{id}`
+  - POST `/create_book` (201 Created)
+  - PUT `/books/{id}` (200 OK)
+  - PATCH `/books/{id}` (200 OK)
+  - DELETE `/books/{id}` (204 No Content)
+
+The UI lives at `templates/books2.html` and uses Bootstrap + fetch to call the endpoints.
+
 ## Example Usage
 
 ### 1. Get all items
